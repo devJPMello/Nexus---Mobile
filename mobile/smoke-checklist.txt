@@ -1,0 +1,13 @@
+Nexus mobile — testes de fumo (manual)
+=====================================
+
+Antes de release ou após alterações no fluxo auth/chat:
+
+[ ] Login (Clerk) abre o dashboard sem crash
+[ ] Abrir cada agente a partir dos cartões → /chat com título e mensagem vazia coerentes
+[ ] Enviar mensagem → indicador Nexus na lista; resposta aparece; sem overlay "Carregando histórico" indevido
+[ ] Histórico (threads): lista, pull-to-refresh, filtro, abrir conversa → chat
+[ ] Voltar do chat ao dashboard (seta) → não fica ecrã branco; contexto limpo
+[ ] Comunidade (sidebar) → dicas / dúvidas; voltar → dashboard
+[ ] Teclado no chat e no dashboard não cobre o campo de mensagem em iOS/Android de referência
+[ ] Perfil / settings abre e volta sem perder sessão
